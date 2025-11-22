@@ -1,0 +1,125 @@
+/* start global style */
+body {
+    background-color: #0D0D0D;
+    color: #f9f6f6 !important;
+    overflow: hidden;
+}
+
+i {
+    cursor: pointer;
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.alert {
+    width: fit-content;
+}
+
+/* end global style */
+
+
+/* start sidebar style */
+.side-menu {
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    z-index: 99;
+    width: 300px;
+    display: flex;
+    transform: translateX(-74%);
+    transition: transform 0.5s ease;
+}
+
+
+
+.side-menu.open {
+    transform: translateX(0);
+}
+
+.nav-tab {
+    width: 73%;
+    background-color: #0D0D0D;
+}
+
+.nav-header {
+    width: 25%;
+    background-color: #ffffff;
+    color: #000;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.2rem 0.5rem;
+}
+
+.logo {
+    width: 50px;
+}
+
+.icon {
+    cursor: pointer;
+}
+/* end sidebar style */
+
+
+/* start lINKS style */
+
+.links li {
+    position: relative;
+    top: 300px;
+    transition: top 0.45s ease;
+}
+
+.links li.show {
+    top: 0;
+}
+/* end lINKS style */
+
+
+/* start meal style  */
+.meal-layer {
+    width: 100%;
+    height: 100%;
+    background-color: #f9f6f6ca;
+    top: 100%;
+    transition: .5s;
+}
+
+.meal:hover .meal-layer {
+    top: 0;
+}
+/* end meal style  */
+.disblay-my-data{
+    width: 99.75% !important;
+    margin-left: .25% !important;
+}
+
+/* start loading screan */
+.loading-screen {
+    z-index: 999;
+    display: flex;
+    transition: opacity 0.35s ease, visibility 0.35s;
+}
+
+.inner-screen {
+    position: absolute;
+    z-index: 9;
+    background-color: #0D0D0D;
+    display: flex;
+    transition: opacity 0.35s ease, visibility 0.35s;
+}
+
+.hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+/* end loading screan */
